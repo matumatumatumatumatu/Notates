@@ -81,5 +81,5 @@ jobs:
         with:
           app-name: 'notates'
           slot-name: 'Production'
-          package: .
+          package: release/backend.zip
           
